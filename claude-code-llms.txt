@@ -1,0 +1,152 @@
+# Claude Code Documentation Map
+
+Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows through natural language commands.
+
+## Getting Started
+
+- Claude Code Overview
+  https://code.claude.com/docs/en/overview
+  Get started in 30 seconds. Learn what Claude Code does, why developers love it, and the key features.
+
+- Quickstart Guide
+  https://code.claude.com/docs/en/quickstart
+  Installation, login, first session, first code change, Git usage, and common first tasks.
+
+- Common Workflows
+  https://code.claude.com/docs/en/common-workflows
+  Understand new codebases, find relevant code, fix bugs, refactor code, use specialized subagents, Plan Mode, work with tests, create pull requests, handle documentation, and work with images.
+
+## Core Features
+
+- Claude Code on the Web
+  https://code.claude.com/docs/en/claude-code-on-the-web
+  Cloud-based execution, isolated virtual machines, network access and security, and limitations.
+
+- Plugins
+  https://code.claude.com/docs/en/plugins
+  Plugin system, quickstart, structure, installation, and management of custom extensions.
+
+- Plugins Reference
+  https://code.claude.com/docs/en/plugins-reference
+  Complete technical reference for the Claude Code plugin system, including schemas, CLI commands, and component specifications.
+
+- Skills
+  https://code.claude.com/docs/en/skills
+  Create, manage, and share Skills to extend Claude's capabilities in Claude Code.
+
+- Subagents
+  https://code.claude.com/docs/en/subagents
+  Subagent configuration, file locations, plugin agents, CLI-based configuration, model selection, available tools, and managing specialized agents.
+
+- Output Styles
+  https://code.claude.com/docs/en/output-styles
+  Customize how Claude Code presents its output and results.
+
+## Configuration & Customization
+
+- Settings
+  https://code.claude.com/docs/en/settings
+  Preferences (theme, notifications, editor mode), OAuth session, MCP server configurations, per-project state, and permissions.
+
+- Hooks Reference
+  https://code.claude.com/docs/en/hooks
+  Automation through lifecycle events, PreToolUse, PostToolUse, and Notification hooks for quality gates and automatic actions.
+
+- Slash Commands
+  https://code.claude.com/docs/en/slash-commands
+  Built-in commands and custom slash command implementation.
+
+- Manage Claude's Memory
+  https://code.claude.com/docs/en/memory
+  Hierarchical memory structure, memory files, /memory command, /clear, /compact commands.
+
+## Integration & Extensibility
+
+- Connect Claude Code to Tools via MCP
+  https://code.claude.com/docs/en/mcp
+  Model Context Protocol integration, installing and managing MCP servers, authentication, available MCP servers.
+
+- VS Code Integration
+  https://code.claude.com/docs/en/vs-code
+  Installation and configuration of Claude Code extension for VS Code with inline diffs, @-mentions, plan review, and keyboard shortcuts.
+
+- CLI Reference
+  https://code.claude.com/docs/en/cli-reference
+  Command-line interface documentation and available CLI commands.
+
+- GitHub Actions
+  https://code.claude.com/docs/en/github-actions
+  v1.0 with breaking changes, automatic mode detection, PR and issue integration.
+
+- LLM Gateway Configuration
+  https://code.claude.com/docs/en/llm-gateway
+  Configure custom LLM backends and gateway settings.
+
+## Setup & Administration
+
+- Setup
+  https://code.claude.com/docs/en/setup
+  Installation, authentication, and initial configuration.
+
+- Data Usage
+  https://code.claude.com/docs/en/data-usage
+  Information about Statsig telemetry, Sentry error logging, and /bug command data handling.
+
+- Monitoring Usage
+  https://code.claude.com/docs/en/monitoring-usage
+  OpenTelemetry metrics and events for monitoring and observability.
+
+- Troubleshooting
+  https://code.claude.com/docs/en/troubleshooting
+  Common issues, solutions, and debugging techniques.
+
+## Enterprise & Deployment
+
+- Third-Party Integrations
+  https://code.claude.com/docs/en/third-party-integrations
+  Enterprise deployment overview and integration with various infrastructure services.
+
+- Claude Code on Azure AI Foundry
+  https://code.claude.com/docs/en/azure-ai-foundry
+  Integration with Microsoft Azure AI Foundry.
+
+## Documentation
+
+- Claude Code Documentation Map
+  https://code.claude.com/docs/en/claude_code_docs_map
+  Auto-generated comprehensive map of all Claude Code documentation (updated by GitHub Actions).
+
+- Official Documentation Portal
+  https://docs.claude.com/
+  Unified documentation for Claude Developer Platform and Claude Code.
+
+## Agent SDK
+
+- Agent SDK Overview
+  https://code.claude.com/docs/en/sdk/sdk-overview
+  Building agents programmatically, API references, and SDK development patterns.
+
+## Additional Resources
+
+- Official GitHub Repository
+  https://github.com/anthropics/claude-code
+  Source code, issues, and community contributions.
+
+- Awesome Claude Code
+  https://github.com/hesreallyhim/awesome-claude-code
+  Curated list of awesome commands, files, workflows, and tools for Claude Code.
+
+- Claude Code Best Practices
+  https://www.anthropic.com/engineering/claude-code-best-practices
+  Best practices for effective agentic coding with Claude Code.
+
+- Blog: Using CLAUDE.MD Files
+  https://claude.com/blog/using-claude-md-files
+  Guide on customizing Claude Code for your codebase using CLAUDE.md files.
+
+## Installation Scripts
+
+macOS/Linux: curl -fsSL https://claude.ai/install.sh | bash
+Windows: irm https://claude.ai/install.ps1 | iex
+Homebrew: brew install --cask claude-code
+NPM: npm install -g @anthropic-ai/claude-code
